@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="ETICARET.Business/ETICARET.Business.csproj" Id="c90afd67-6b7c-41a3-ab1c-f6119b9a7143" />
   <Project Path="ETICARET.DataAccess/ETICARET.DataAccess.csproj" />
   <Project Path="ETICARET.Entities/ETICARET.Entities.csproj" />
 </Solution>

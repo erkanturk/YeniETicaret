@@ -1,12 +1,10 @@
 ﻿using ETICARET.DataAccess.Abstract;
 using ETICARET.Entities;
 using Microsoft.EntityFrameworkCore;
-using Microsoft.EntityFrameworkCore.Metadata.Internal;
-using System;
-using System.Collections.Generic;
+
 using System.Linq.Expressions;
-using System.Text;
-using static System.Net.WebRequestMethods;
+
+
 
 namespace ETICARET.DataAccess.Concrete.EfCore
 {
